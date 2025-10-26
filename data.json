@@ -1,0 +1,33 @@
+{
+  "hero": {
+    "name": "Kate",
+    "tagline": "Creative web developer & digital artist crafting pastel dreams with a touch of code and coffee ☕",
+    "image": "kuting.jpg"
+  },
+  "about": {
+    "title": "About Me 💌",
+    "text": "I love designing pastel-themed websites that blend art, animation, and warmth. My style focuses on clean, cozy layouts that make users feel calm and inspired. Coding is not just logic—it’s creative storytelling in pixels."
+  },
+  "gallery": [
+    { "title": "Soft UI Design", "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=400" },
+    { "title": "Dreamy Illustrations", "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400" },
+    { "title": "Creative Coding", "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400" },
+    { "title": "Pastel Prints", "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400" }
+  ],
+  "skills": [
+    { "name": "HTML & CSS", "level": 90 },
+    { "name": "JavaScript", "level": 80 },
+    { "name": "UI/UX Design", "level": 85 },
+    { "name": "Digital Illustration", "level": 75 }
+  ],
+  "journal": [
+    { "title": "☁️ Inspiration in Simplicity", "text": "Creativity often blooms from gentle colors, quiet mornings, and a cup of coffee by the window." },
+    { "title": "🌸 Pastel Love", "text": "Soft pinks and lilacs are not just hues—they’re feelings of comfort and calm in code form." },
+    { "title": "💫 Learning Every Day", "text": "Every design and bug is part of the process. I’m growing with each line I write." }
+  ],
+  "contact": {
+    "email": "shechinah@example.com",
+    "github": "https://github.com/yourusername",
+    "instagram": "https://instagram.com/yourusername"
+  }
+}

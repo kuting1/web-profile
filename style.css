@@ -1,0 +1,173 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #fffafc, #fff0f5);
+  color: #444;
+  overflow-x: hidden;
+}
+
+/* Animated Background */
+#bgCanvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  background: linear-gradient(180deg, #fffafc, #ffe6f0);
+}
+
+/* Header */
+.header {
+  background: rgba(252,228,236,0.9);
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 2rem;
+  position: sticky; top: 0; z-index: 10;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  backdrop-filter: blur(10px);
+}
+.logo { color: #e91e63; font-weight: 700; font-size: 1.4rem; }
+.nav-links { list-style: none; display: flex; gap: 1.5rem; }
+.nav a { text-decoration: none; color: #555; font-weight: 500; transition: 0.3s; }
+.nav a:hover { color: #e91e63; }
+.menu-toggle { display: none; font-size: 1.8rem; cursor: pointer; }
+
+/* Hero */
+.hero {
+  padding: 5rem 1rem;
+  text-align: center;
+  background: transparent;
+  position: relative;
+}
+.hero-content { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem; }
+.hero-img {
+  width: 200px; height: 200px; border-radius: 50%;
+  object-fit: cover; border: 6px solid #f8bbd0;
+  box-shadow: 0 0 20px rgba(233,30,99,0.3);
+  animation: float 4s ease-in-out infinite;
+}
+.hero-text h1 { color: #e91e63; font-size: 2rem; }
+.hero-text span { color: #ad1457; }
+.hero-text p { max-width: 500px; margin: 1rem auto; color: #555; }
+.btn {
+  background: #e91e63; color: #fff;
+  padding: 0.8rem 1.5rem; border-radius: 25px;
+  text-decoration: none; transition: 0.3s;
+  display: inline-block;
+}
+.btn:hover { transform: scale(1.05); background: #d81b60; }
+
+/* Sections */
+section { padding: 3rem 1rem; text-align: center; }
+h2 { color: #e91e63; margin-bottom: 1rem; }
+
+/* Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.4s ease;
+}
+.card:hover { transform: translateY(-8px) scale(1.03); }
+.card img { width: 100%; height: 180px; object-fit: cover; }
+.card h3 { padding: 1rem; color: #ad1457; }
+
+/* Skills */
+.skills { background: #fce4ec; }
+.skill-item {
+  max-width: 500px; margin: 1rem auto; text-align: left;
+}
+.skill-item span { font-weight: 600; color: #ad1457; }
+.bar {
+  background: #fff; border-radius: 20px; overflow: hidden; margin-top: 0.5rem;
+}
+.fill {
+  height: 10px;
+  background: linear-gradient(90deg, #f48fb1, #ec407a);
+  animation: fillAnim 2s ease;
+}
+
+/* Journal */
+.entry {
+  background: #fffafc;
+  border-left: 4px solid #f48fb1;
+  max-width: 600px;
+  margin: 1rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  animation: fadeUp 1s ease forwards;
+}
+.entry h3 { color: #d81b60; margin-bottom: 0.5rem; }
+
+/* Contact */
+.contact {
+  background: rgba(252,228,236,0.9);
+  color: black;
+}
+.contact-links a {
+  margin: 0.5rem;
+  text-decoration: none;
+  background: #fff;
+  color: #e91e63;
+  padding: 0.6rem 1.2rem;
+  border-radius: 20px;
+  display: inline-block;
+  transition: transform 0.3s;
+}
+.contact-links a:hover {
+  transform: translateY(-3px);
+  background: #fce4ec;
+}
+
+/* Footer */
+footer {
+  background: #f8bbd0;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fillAnim {
+  from { width: 0; }
+  to { width: var(--width, 100%); }
+}
+.fade-in { animation: fadeUp 1s ease forwards; opacity: 0; }
+.float-up { animation: float 5s ease-in-out infinite; }
+.pop-in { animation: fadeUp 1s ease-in; }
+.pulse { animation: pulse 2s infinite; }
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; flex-direction: column;
+    background: #fce4ec; position: absolute;
+    top: 70px; right: 0;
+    width: 200px; border-radius: 0 0 0 10px;
+    padding: 1rem;
+  }
+  .nav-links.active { display: flex; }
+  .menu-toggle { display: block; }
+  .hero-content { flex-direction: column; }
+  .hero-img { width: 150px; height: 150px; }
+}
